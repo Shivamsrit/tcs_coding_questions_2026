@@ -6,7 +6,16 @@ This repository contains important coding problems frequently asked in TCS, prod
 📂 Repository Structure
 -----------------------
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   TCS_Coding_Questions_2026  │  ├── Array  ├── Matrix  ├── Math  ├── Number-System  ├── String  ├── SQL  └── README.md   `
+TCS_Coding_Questions_2026
+│
+├── Array
+├── Matrix
+├── Math
+├── Number-System
+├── String
+├── SQL
+└── README.md
+
 
 📑 Table of Contents
 --------------------
